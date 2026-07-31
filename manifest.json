@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Insta Unfollow Helper",
+  "version": "1.0",
+  "description": "Reviews and whitelists accounts you follow who do not follow you back.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://*.instagram.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.instagram.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
